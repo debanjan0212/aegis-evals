@@ -3,11 +3,11 @@
 The Aegis scoreboard: recorded incidents with known right answers. Every model and prompt change is replayed against them, and a worse score blocks the release.
 
 > **Status: not started.** This repository holds the name for a planned piece of [Aegis](https://github.com/debanjan0212/aegis-war-room).
-> Nothing runs from here yet. Today this code lives in nothing yet; the closest thing is `scenarios/` in aegis-war-room and the scored eval suite in [argus-sre-agent](https://github.com/debanjan0212/argus-sre-agent).
+> Nothing runs from here yet, and no code for it exists anywhere yet. The closest thing is `scenarios/` in aegis-war-room and the scored eval suite in [argus-sre-agent](https://github.com/debanjan0212/argus-sre-agent).
 
 Part of the Aegis family: [aegis-war-room](https://github.com/debanjan0212/aegis-war-room) (the orchestrator, and the family's front door) ·
-[aegis-infra](https://github.com/debanjan0212/aegis-infra) · [aegis-deploy](https://github.com/debanjan0212/aegis-deploy) ·
-[aegis-pipelines](https://github.com/debanjan0212/aegis-pipelines). How they fit together:
+[aegis-web](https://github.com/debanjan0212/aegis-web) (the sign-in console) · [aegis-infra](https://github.com/debanjan0212/aegis-infra) ·
+[aegis-deploy](https://github.com/debanjan0212/aegis-deploy) · [aegis-pipelines](https://github.com/debanjan0212/aegis-pipelines). How they fit together:
 [debanjan0212.github.io](https://debanjan0212.github.io/architecture/).
 
 ## When it starts
@@ -41,3 +41,5 @@ aegis-evals/
 - The design, step by step: [BLUEPRINT §2.9](https://github.com/debanjan0212/aegis-war-room/blob/main/docs/BLUEPRINT.md#29-aegis-evals-the-scoreboard)
 - Where it fits and when: [ROADMAP](https://github.com/debanjan0212/aegis-war-room/blob/main/docs/ROADMAP.md)
 - The order the repositories are built in: [BLUEPRINT §3.1](https://github.com/debanjan0212/aegis-war-room/blob/main/docs/BLUEPRINT.md#31-the-order-to-build-in)
+
+MIT licence.
